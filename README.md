@@ -34,8 +34,8 @@ Retail Store Sales dataset (\[Kaggle]([Retail Store Sales: Dirty for Data Cleani
 
 **Limitations:**
 
-* Discount Applied's "Unknown" category (33% of rows) limits confidence in any discount-related conclusions — the missingness pattern itself isn't understood (e.g. whether it's random or tied to a specific time period or system).
-* Total Spent outliers were capped at a statistical boundary rather than investigated individually — a production pipeline handling real business data might flag these for manual review instead of automatically adjusting them.
+* Discount Applied's "Unknown" category (33% of rows) limits confidence in any discount-related conclusions - the missingness pattern itself isn't understood (e.g. whether it's random or tied to a specific time period or system).
+* Total Spent outliers were capped at a statistical boundary rather than investigated individually - a production pipeline handling real business data might flag these for manual review instead of automatically adjusting them.
 * Item's missing values (9.6%) were filled with "Unknown" rather than investigated for a pattern (e.g. specific categories more prone to missing item names).
 
 
