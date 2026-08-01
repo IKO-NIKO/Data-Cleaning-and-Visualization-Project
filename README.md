@@ -14,10 +14,10 @@ Retail Store Sales dataset (\[Kaggle]([Retail Store Sales: Dirty for Data Cleani
 
 * Item (1,213 missing) - filled with "Unknown" (no sensible average for text)
 * Price Per Unit, Quantity, Total Spent (\~604-609 missing each) - filled with median
-* Discount Applied (4,199 missing, 33%) — kept as a separate "Unknown" category rather than assumed False, since 33% missing is too large to guess safely
-* Duplicates checked — none found
+* Discount Applied (4,199 missing, 33%) - kept as a separate "Unknown" category rather than assumed False, since 33% missing is too large to guess safely
+* Duplicates checked - none found
 * Total Spent outliers (values above \~$372) capped using the IQR method
-* Category, Payment Method, Location checked for inconsistent text formatting — clean, no fixes needed
+* Category, Payment Method, Location checked for inconsistent text formatting - clean, no fixes needed
 
 
 
@@ -26,8 +26,8 @@ Retail Store Sales dataset (\[Kaggle]([Retail Store Sales: Dirty for Data Cleani
 * Butchers leads all categories in revenue ($215,465).
 * Next revenue lead by Electric Household Essentials ($211,566).
 * Milk Products, the lowest, still trails the top by only \~13% (revenue is fairly evenly spread)
-* Online transactions generate slightly more revenue ($821,037) than In-store ($793,790) — a modest \~3% gap.
-* Total Spent correlates more strongly with Quantity (0.71) than Price Per Unit (0.60) — spending is driven more by how much people buy than price.
+* Online transactions generate slightly more revenue ($821,037) than In-store ($793,790) - a modest \~3% gap.
+* Total Spent correlates more strongly with Quantity (0.71) than Price Per Unit (0.60) - spending is driven more by how much people buy than price.
 * Payment methods are fairly balanced, with Cash slightly ahead (\~$530K) over Digital Wallet and Credit Card.
 
 
